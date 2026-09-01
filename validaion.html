@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Registration Form </h1>
+    <br><br>
+    <form >
+        <label for="Name">Username:</label>
+        <input type="text" id="Name" placeholder="Enter Your Name"  required>
+        <br><br>
+        <label for="phone">Phone No:</label>
+        <input type="text" id="phone" placeholder="Enter your Mobile Number" minlength="10" maxlength="10" required>
+        <br><br>
+        <label for="Email">Email:</label>
+        <input type="Email" id="Email" placeholder="Enter Password Here" required>
+        <br><br>
+        <label for="Pass">Password:</label>
+        <input type="password" id="pass" placeholder="Enter Your Password" minlength="6" required>
+        <br><br>
+        <label for="conpass">Re-Password:</label>
+        <input type="password" id="conpass" placeholder="confirm Password" minlength="6">
+
+        <script>
+            function validate(){
+            let name=document.getElementById("Name");
+            if((n==" ") && (n!=String) ){
+                alert('Please Fill Your Name');
+                return false;
+            }
+            
+
+        }
+        </script>
+
+    </form>
+    
+</body>
+</html>

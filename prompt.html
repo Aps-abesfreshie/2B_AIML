@@ -8,6 +8,13 @@
         function sum(){
             let age=parseInt(prompt("Enter Value of a"));
             if(age>=18){
+                let c=confirm("Do want to sumbit your Response");
+                if(c){
+                    alert("Your response is Submitted");
+                }
+                else{
+                    alert("Thank You");
+                }
                 alert("You are eligible for voting");
             }
             else{
@@ -17,7 +24,7 @@
     </script>
 </head>
 <body>
-    <input type="button" onclick="sum()" value="result">
+    <input type="button" onclick="sum()" value="Check Your Eligibility">
     
 </body>
 </html>
